@@ -12,7 +12,5 @@ Install
 Use
 ------------------------------------------------------------
 1. Click the extension icon, upload your CV (PDF/DOC/DOCX) and fill in your details once. These cover name, phone, experience, CTC and notice period, and other details. they are saved.
-
 2. Open a job search results page on LinkedIn, Indeed or Naukri and other jobs platforms.
-
-3.Switch the toggle ON. It goes through every job on the page, applies, and moves to the next page. Switch it OFF to stop.
+3. Switch the toggle ON. It goes through every job on the page, applies, and moves to the next page. Switch it OFF to stop.
